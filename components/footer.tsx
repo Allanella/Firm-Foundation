@@ -60,7 +60,7 @@ export function Footer() {
               <h4 className="text-lg font-poppins font-bold">Firm Foundation</h4>
             </div>
             <p className="text-primary-foreground/80 text-sm leading-relaxed">
-              Providing quality education with nurturing care in a safe, inspiring environment for over a decade.
+              Providing quality education with nurturing care in a safe, inspiring environment for over two decades.
             </p>
             <div className="flex gap-4 mt-4">
               <a href="#" className="hover:text-accent transition font-semibold">f</a>
@@ -99,15 +99,18 @@ export function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex gap-2">
                 <Phone size={18} className="flex-shrink-0 mt-0.5" />
-                <a href="tel:+2348012345678" className="hover:text-accent transition">+256 ⁠708273363</a>
+                <div className="flex flex-col">
+                  <a href="tel:+256772624307" className="hover:text-accent transition">0772 624 307</a>
+                  <a href="tel:+256708273363" className="hover:text-accent transition">0708 273 363</a>
+                </div>
               </li>
               <li className="flex gap-2">
                 <Mail size={18} className="flex-shrink-0 mt-0.5" />
-                <a href="mailto:info@firmfoundation.edu" className="hover:text-accent transition">info@firmfoundation.edu</a>
+                <a href="mailto:ffnjsl@gmail.com" className="hover:text-accent transition">ffnjsl@gmail.com</a>
               </li>
               <li className="flex gap-2">
                 <MapPin size={18} className="flex-shrink-0 mt-0.5" />
-                <span>123 Education Street, Kampala, Uganda</span>
+                <span>Lubowa, opp. Roofings, off Kamoga Road, Entebbe Road</span>
               </li>
             </ul>
           </div>
@@ -116,9 +119,26 @@ export function Footer() {
         {/* Divider */}
         <div className="border-t border-white/10" />
 
-        {/* Copyright */}
-        <div className="mt-12 text-center text-primary-foreground/70 text-sm">
+        {/* Copyright & Developer Credit */}
+        <div className="mt-12 flex flex-col md:flex-row items-center justify-between gap-3 text-primary-foreground/70 text-sm">
           <p>&copy; 2024 Firm Foundation Nursery and Junior School. All rights reserved.</p>
+          <p>
+            Developed by{' '}
+            <a
+              href="tel:+256700966715"
+              className="text-primary-foreground/90 font-medium hover:text-accent transition"
+            >
+              Baliddawa Allan
+            </a>{' '}
+            &middot;{' '}
+            <a href="tel:+256700966715" className="hover:text-accent transition">
+              0700 966 715
+            </a>{' '}
+            /{' '}
+            <a href="tel:+256785639406" className="hover:text-accent transition">
+              0785 639 406
+            </a>
+          </p>
         </div>
       </div>
     </footer>

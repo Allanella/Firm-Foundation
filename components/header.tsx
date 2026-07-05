@@ -25,9 +25,9 @@ export function Header() {
       <div className="hidden sm:block bg-primary text-primary-foreground py-3 border-b border-accent/20">
         <div className="max-w-7xl mx-auto px-4 flex justify-between items-center text-sm">
           <div className="flex gap-6">
-            <a href="tel:+2348012345678" className="flex items-center gap-2 hover:opacity-80 transition">
+            <a href="tel:+2560708273363" className="flex items-center gap-2 hover:opacity-80 transition">
               <Phone size={16} />
-              <span>+234 801 234 5678</span>
+              <span>+256 ⁠0708273363</span>
             </a>
             <a href="mailto:info@firmfoundation.edu" className="flex items-center gap-2 hover:opacity-80 transition">
               <Mail size={16} />
