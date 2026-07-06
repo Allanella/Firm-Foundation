@@ -131,8 +131,8 @@ export function Hero() {
 
           <div className="relative h-full w-full rounded-3xl overflow-hidden shadow-2xl ring-1 ring-black/5">
             <Image
-              src="/hero-image.png"
-              alt="Students learning together"
+              src="/school.jpeg"
+              alt="School campus"
               fill
               className="object-cover"
               priority
