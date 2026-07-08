@@ -6,25 +6,25 @@ import { Star } from 'lucide-react'
 const testimonials = [
   {
     name: 'Mrs. Byamukama',
-    role: 'Parent of Zainab & Khalil',
+    role: 'Parent of Joshua & Jane',
     content: 'Firm Foundation has been transformative for our children. The teachers are dedicated, and we see remarkable progress in both academics and character.',
     rating: 5,
   },
   {
     name: 'Mr. Mukasa',
-    role: 'Parent of Chioma',
+    role: 'Parent of Namukasa',
     content: 'What impressed us most is the holistic approach. Our daughter has become confident, curious, and compassionate. Highly recommended!',
     rating: 5,
   },
   {
     name: 'Dr. & Mrs. Eric',
-    role: 'Parents of Emeka & Amara',
+    role: 'Parents of Allan & Grace',
     content: 'The safety measures and modern facilities give us peace of mind. The curriculum is comprehensive and well-structured.',
     rating: 5,
   },
   {
     name: 'Mrs. Samuel',
-    role: 'Parent of Tunde',
+    role: 'Parent of Michael',
     content: 'My son dreads missing school now! The engaging teaching methods and supportive environment make learning fun for him.',
     rating: 5,
   },

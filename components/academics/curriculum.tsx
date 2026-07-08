@@ -5,35 +5,35 @@ import { motion } from 'framer-motion'
 const subjects = [
   {
     name: 'English',
-    description: 'Comprehensive language skills - reading, writing, speaking, and listening with emphasis on literature appreciation.',
+    description: 'Developing early literacy, storytelling, reading, writing, and speaking skills to build confident communicators.',
   },
   {
     name: 'Mathematics',
-    description: 'Problem-solving, critical thinking, and practical application of mathematical concepts in real-world scenarios.',
+    description: 'Building strong foundational numeracy, logical thinking, and playful problem-solving through practical activities.',
   },
   {
     name: 'Sciences',
-    description: 'Biology, Chemistry, and Physics through hands-on experiments and inquiry-based learning.',
+    description: 'Exploring the natural world, plants, animals, and everyday phenomena through fun, hands-on experiments and discovery.',
   },
   {
     name: 'Social Studies',
-    description: 'History, Geography, Civic Education fostering global awareness and cultural sensitivity.',
+    description: 'Learning about our local community, environments, and cultures to foster citizenship, sharing, and global awareness.',
   },
   {
     name: 'Arts & Design',
-    description: 'Visual arts, music, drama, and design creativity, encouraging self-expression and innovation.',
+    description: 'Nurturing self-expression and creativity through joyful exploration of visual arts, music, drama, and crafts.',
   },
   {
     name: 'Physical Education',
-    description: 'Sports, fitness, and wellness programs promoting health, teamwork, and character development.',
+    description: 'Promoting physical health, coordination, and motor skills through active play, sportsmanship, and teamwork.',
   },
   {
     name: 'Information Technology',
-    description: 'Digital literacy, coding basics, and technology skills for the modern world.',
+    description: 'Introduction to basic digital literacy, computer use, and foundational problem-solving logic in a safe environment.',
   },
   {
     name: 'Life Skills',
-    description: 'Character building, leadership, entrepreneurship, and emotional intelligence development.',
+    description: 'Fostering emotional intelligence, kindness, sharing, personal hygiene, and leadership in day-to-day interactions.',
   },
 ]
 
